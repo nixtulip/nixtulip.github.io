@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nixtulip Linux</title>
+<meta name="description" content="Nixtulip Linux: i3, Nix e uma base atualizada. O básico que você precisa para sobreviver.">
+<meta property="og:title" content="Nixtulip Linux">
+<meta property="og:description" content="O básico que você precisa para sobreviver.">
+<meta property="og:image" content="https://nixtulip.github.io/prints/mesa.webp">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="fonte/0xProto-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<dialog id="escolha">
+  <img src="logo.png" alt="" width="120" height="120">
+  <p id="pergunta"></p>
+  <div id="linguas"></div>
+</dialog>
+
+<header>
+  <nav>
+    <a class="marca" href="#topo"><img src="favicon.png" alt="Nixtulip" width="22" height="22"></a>
+    <a href="#atalhos"><b>1</b><span data-t="n_atalhos"></span></a>
+    <a href="#programas"><b>2</b><span data-t="n_programas"></span></a>
+    <a href="#nix"><b>3</b><span data-t="n_nix"></span></a>
+    <a href="#base"><b>4</b><span data-t="n_base"></span></a>
+    <a href="#instalar"><b>5</b><span data-t="n_instalar"></span></a>
+  </nav>
+  <button id="idioma" type="button"></button>
+</header>
+
+<main>
+  <section id="topo">
+    <div>
+      <h1 data-t="lema"></h1>
+      <ul class="soma"><li data-t="l1"></li><li data-t="l2"></li><li data-t="l3"></li></ul>
+      <p class="acao"><a class="baixar" href="#instalar" data-t="baixar"></a> <span id="estado" role="status"></span></p>
+      <p class="fraco" data-t="requisitos"></p>
+      <p class="fraco" data-t="slop"></p>
+    </div>
+    <img src="logo.png" alt="" width="640" height="640">
+  </section>
+
+  <div class="prints">
+    <figure><a href="prints/mesa.webp"><img src="prints/mesa.webp" alt="" data-alt="f_mesa" width="1600" height="900" loading="lazy"></a><figcaption data-t="f_mesa"></figcaption></figure>
+    <div><figure><a href="prints/menu.webp"><img src="prints/menu.webp" alt="" data-alt="f_menu" width="1600" height="900" loading="lazy"></a><figcaption data-t="f_menu"></figcaption></figure><figure><a href="prints/xfce.webp"><img src="prints/xfce.webp" alt="" data-alt="f_xfce" width="1600" height="900" loading="lazy"></a><figcaption data-t="f_xfce"></figcaption></figure></div>
+  </div>
+
+  <section id="atalhos">
+    <h2 data-t="t_atalhos"></h2>
+    <p data-t="p_atalhos"></p>
+    <div id="teclas"></div>
+    <p data-t="p_trocar"></p>
+    <figure><a href="prints/central.webp"><img src="prints/central.webp" alt="" data-alt="f_central" width="1600" height="900" loading="lazy"></a><figcaption data-t="f_central"></figcaption></figure>
+  </section>
+
+  <section id="programas">
+    <h2 data-t="t_programas"></h2>
+    <p data-t="p_programas"></p>
+    <dl class="lista">
+      <dt>Nixtulip Central</dt><dd data-t="g_central"></dd>
+      <dt>Firefox</dt><dd data-t="g_navegador"></dd>
+      <dt>Canivt</dt><dd data-t="g_canivt"></dd>
+      <dt>Thunar</dt><dd data-t="g_thunar"></dd>
+      <dt>Xfce Terminal</dt><dd data-t="g_terminal"></dd>
+      <dt>VLC, Parole</dt><dd data-t="g_vlc"></dd>
+      <dt>Ristretto</dt><dd data-t="g_fotos"></dd>
+      <dt>Mousepad</dt><dd data-t="g_texto"></dd>
+      <dt>Xarchiver</dt><dd data-t="g_zip"></dd>
+      <dt>GParted</dt><dd data-t="g_discos"></dd>
+      <dt>Xfburn</dt><dd data-t="g_gravar"></dd>
+    </dl>
+  </section>
+
+  <section id="nix">
+    <h2 data-t="t_nix"></h2>
+    <p data-t="p_nix"></p>
+    <dl class="term">
+      <dt>nixtulip buscar gimp</dt><dd data-t="c1"></dd>
+      <dt>nixtulip instalar gimp</dt><dd data-t="c2"></dd>
+      <dt>nixtulip versoes gimp</dt><dd data-t="c3"></dd>
+      <dt>nixtulip usar gimp 2.10.38</dt><dd data-t="c4"></dd>
+      <dt>nixtulip atualizar</dt><dd data-t="c5"></dd>
+      <dt>nixtulip remover gimp</dt><dd data-t="c6"></dd>
+    </dl>
+    <p data-t="p_nix2"></p>
+  </section>
+
+  <section id="base">
+    <h2 data-t="t_base"></h2>
+    <p data-t="p_base"></p>
+    <p data-t="agentes"></p>
+    <h3 data-t="novidades"></h3>
+    <div id="novidades"></div>
+  </section>
+
+  <section id="instalar">
+    <h2 data-t="t_instalar"></h2>
+    <ol>
+      <li><p data-t="i1"></p>
+        <div class="grava">
+          <div><h3 data-t="w_t"></h3><ul><li data-t="w1"></li><li data-t="w2"></li><li data-t="w3"></li><li data-t="w4"></li><li data-t="w5"></li></ul></div>
+          <div><h3 data-t="x_t"></h3><p data-t="x1"></p><pre>sudo dd if=nixtulip.iso of=/dev/sdX bs=4M status=progress oflag=sync</pre></div>
+        </div></li>
+      <li data-t="i2"></li>
+      <li data-t="i3"></li>
+      <li data-t="i4"></li>
+    </ol>
+    <p class="acao"><a class="baixar" href="#instalar" data-t="baixar"></a> <span class="estado2"></span></p>
+  </section>
+</main>
+
+<footer><span data-t="rodape"></span> <a href="https://github.com/nixtulip">GitHub</a></footer>
+<noscript><p style="padding:2em">Nixtulip Linux. This page needs JavaScript. / Esta página precisa de JavaScript. <a href="https://github.com/nixtulip">GitHub</a></p></noscript>
+<script src="textos.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

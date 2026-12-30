@@ -1,0 +1,2 @@
+# Repositórios da base do Nixtulip, um por linha
+https://github.com/nixtulip/base
