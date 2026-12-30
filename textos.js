@@ -53,7 +53,7 @@ const TEXTOS = {
   k_janelas: ['Janelas', 'Windows', 'Ventanas', 'Fenêtres', 'Fenster', 'Finestre'],
   k_areas: ['Áreas de trabalho', 'Workspaces', 'Áreas de trabajo', 'Bureaux', 'Arbeitsflächen', 'Aree di lavoro'],
   k_sistema: ['Sistema', 'System', 'Sistema', 'Système', 'System', 'Sistema'],
-  f_mesa: ['i3 com o Canivt, o Thunar e o terminal lado a lado', 'i3 with Canivt, Thunar and the terminal side by side', 'i3 con Canivt, Thunar y la terminal lado a lado', 'i3 avec Canivt, Thunar et le terminal côte à côte', 'i3 mit Canivt, Thunar und Terminal nebeneinander', 'i3 con Canivt, Thunar e il terminale affiancati'],
+  f_mesa: ['Canivt, neofetch e a busca de programas', 'Canivt, neofetch and the program search', 'Canivt, neofetch y la búsqueda de programas', 'Canivt, neofetch et la recherche de logiciels', 'Canivt, neofetch und die Programmsuche', 'Canivt, neofetch e la ricerca di programmi'],
   f_menu: ['O menu (Super + Espaço)', 'The menu (Super + Space)', 'El menú (Super + Espacio)', 'Le menu (Super + Espace)', 'Das Menü (Super + Leertaste)', 'Il menu (Super + Spazio)'],
   f_xfce: ['Xfce', 'Xfce', 'Xfce', 'Xfce', 'Xfce', 'Xfce'],
   f_central: ['Trocar atalhos na Central do Nixtulip', 'Changing shortcuts in Nixtulip Central', 'Cambiar atajos en la Central de Nixtulip', 'Changer les raccourcis dans la Centrale Nixtulip', 'Kürzel ändern in der Nixtulip-Zentrale', 'Cambiare scorciatoie nella Centrale di Nixtulip'],
