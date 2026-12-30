@@ -44,6 +44,8 @@ function usa(i) {
   $('#idioma').textContent = IDIOMAS[i][1]; $('#idioma').setAttribute('aria-label', t('idioma') + ': ' + IDIOMAS[i][1]);
   todos('[data-alt]').forEach(e => { e.alt = t(e.dataset.alt); });
   todos('.acao span').forEach(e => { e.textContent = LINK_DA_ISO ? `ISO, ${TAMANHO.toLocaleString(IDIOMAS[i][0])} GB` : t('embreve'); });
+  if (document.body.dataset.titulo) document.title = t(document.body.dataset.titulo) + ': Nixtulip Linux';
+  if (!$('#soma')) return;      // o resto só existe na página inicial
   $('#soma').textContent = LINK_DA_ISO ? 'SHA256 ' + SHA256 : '';
   atalhos(); novidades();
 }
@@ -79,5 +81,5 @@ function marca() {
 addEventListener('scroll', marca, { passive: true }); marca();
 addEventListener('keydown', e => {
   if (e.ctrlKey || e.altKey || e.metaKey || $('#escolha').open || !/^[1-6]$/.test(e.key)) return;
-  secoes[+e.key].scrollIntoView();
+  secoes[+e.key]?.scrollIntoView();
 });

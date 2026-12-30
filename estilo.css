@@ -42,6 +42,18 @@ section > p { max-width: 72ch; margin: 0 0 20px; }
 .baixar { padding: 11px 20px; background: var(--verm); color: #000; font-weight: 700; text-decoration: none; }
 .baixar:hover { background: #fff; }
 
+/* aprenda.html */
+.aula h1 { margin-bottom: 16px; }
+.aula p kbd, .aula li kbd { min-width: 26px; height: 26px; padding: 0 7px 2px; font-size: 13px; border-bottom-width: 3px; border-radius: 5px; vertical-align: 1px; }
+.aula figure { margin: 28px 0; }
+.aula section > ol > li:first-child { max-width: 76ch; }
+.mais { list-style: none; margin: 0 0 20px; padding: 0; max-width: 76ch; }
+.mais li { margin-bottom: 10px; padding-left: 3ch; text-indent: -3ch; } .mais li > * { text-indent: 0; }
+.mais li::before { content: "+  "; white-space: pre; color: var(--verm); }
+.passo { display: grid; grid-template-columns: 1fr 1.15fr; gap: 16px 40px; align-items: start; padding: 28px 0; border-top: 1px solid #221d1e; }
+.passo h3 { margin: 0 0 8px; } .passo h3 b { color: var(--verm); } .passo p { margin: 0 0 14px; } .passo > * { min-width: 0; }
+.passo img { display: block; width: 100%; height: auto; border: 1px solid var(--linha); }
+
 .prints { display: grid; gap: 14px; margin-top: 64px; }
 .prints > div { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 figure { margin: 0; } figure a { display: block; } figure img { display: block; width: 100%; height: auto; border: 1px solid var(--linha); }
@@ -86,6 +98,7 @@ dialog[open] { display: flex; flex-direction: column; align-items: center; justi
 
 @media (max-width: 960px) { #teclas, .grava { grid-template-columns: 1fr; } }
 @media (max-width: 760px) {
+  .passo { grid-template-columns: 1fr; }
   main { padding: 0 16px; } section { padding-top: 56px; }
   nav a { padding: 0 9px; } nav a:not(.marca) span { display: none; }
   #topo { grid-template-columns: 1fr; gap: 28px; padding-top: 36px; } #topo > img { order: -1; width: 150px; }
