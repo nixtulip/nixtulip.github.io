@@ -47,6 +47,9 @@ figcaption { padding: 8px 0 4px; color: var(--fraco); font-size: 14px; }
 #teclas dt { display: flex; align-items: center; flex: none; gap: 7px; } #teclas dt i { font-style: normal; color: var(--fraco); } #teclas dd { text-align: right; line-height: 1.35; }
 kbd { display: inline-grid; place-items: center; min-width: 36px; height: 34px; padding: 0 9px 3px; font: inherit; font-size: 14px; color: #fff; background: #262122; border: 1px solid #4a3f41; border-bottom: 4px solid #120f10; border-radius: 6px; box-shadow: 0 0 0 1px #000, inset 0 1px 0 #453b3d; }
 kbd.media { min-width: 56px; } kbd.larga { min-width: 120px; }
+.dupla { display: grid; grid-template-columns: 1fr 1fr; gap: 0 56px; } .dupla h3 { margin: 20px 0 6px; }
+.dupla ul { list-style: none; margin: 0; padding: 0; } .dupla li { padding: 10px 0 10px 3ch; text-indent: -3ch; border-bottom: 1px solid #221d1e; }
+.dupla li::before { content: "+  "; white-space: pre; color: var(--verm); } .dupla .voce li::before { content: ">  "; }
 dl { margin: 0 0 24px; }
 dd { margin: 0; }
 .lista { display: grid; grid-template-columns: max-content 1fr; }
@@ -81,7 +84,7 @@ dialog[open] { display: flex; flex-direction: column; align-items: center; justi
   main { padding: 0 16px; } section { padding-top: 56px; }
   nav a { padding: 0 9px; } nav a:not(.marca) span { display: none; }
   #topo { grid-template-columns: 1fr; gap: 28px; padding-top: 36px; } #topo > img { order: -1; width: 150px; }
-  #teclas, .grava, .prints > div { grid-template-columns: 1fr; } #teclas dl div { gap: 10px; } kbd { min-width: 30px; padding: 0 7px 3px; font-size: 13px; } kbd.media { min-width: 44px; } kbd.larga { min-width: 70px; } #teclas dt { gap: 4px; } #teclas dd { font-size: 14px; }
+  #teclas, .grava, .dupla, .prints > div { grid-template-columns: 1fr; } #teclas dl div { gap: 10px; } kbd { min-width: 30px; padding: 0 7px 3px; font-size: 13px; } kbd.media { min-width: 44px; } kbd.larga { min-width: 70px; } #teclas dt { gap: 4px; } #teclas dd { font-size: 14px; }
   .lista, .term { grid-template-columns: 1fr; } .lista dt { border: 0; padding-bottom: 0; } .lista dd { padding-top: 0; color: var(--fraco); }
   .term { gap: 0; padding: 14px; font-size: 14px; } .term dd { margin-bottom: 12px; }
 }

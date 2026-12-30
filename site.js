@@ -67,7 +67,7 @@ if (salvo >= 0) usa(salvo); else pergunta();
 $('#idioma').onclick = pergunta;
 if (LINK_DA_ISO) todos('.baixar').forEach(a => { a.href = LINK_DA_ISO; });
 
-// ---- barra: marca a seção atual; as teclas 1 a 5 trocam de seção, como as áreas do i3
+// ---- barra: marca a seção atual; as teclas 1 a 6 trocam de seção, como as áreas do i3
 const secoes = [...todos('main section')];
 function marca() {
   let atual = secoes.filter(s => s.getBoundingClientRect().top < innerHeight * .4).at(-1);
@@ -76,6 +76,6 @@ function marca() {
 }
 addEventListener('scroll', marca, { passive: true }); marca();
 addEventListener('keydown', e => {
-  if (e.ctrlKey || e.altKey || e.metaKey || $('#escolha').open || !/^[1-5]$/.test(e.key)) return;
+  if (e.ctrlKey || e.altKey || e.metaKey || $('#escolha').open || !/^[1-6]$/.test(e.key)) return;
   secoes[+e.key].scrollIntoView();
 });
