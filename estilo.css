@@ -34,6 +34,11 @@ section > p { max-width: 72ch; margin: 0 0 20px; }
 .soma i { font-style: normal; color: var(--fraco); }
 .fraco, .acao span { color: var(--fraco); font-size: 14px; }
 .acao { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin: 0 0 12px; }
+.parte { padding: 10px 19px; border: 1px solid var(--verm); font-weight: 700; text-decoration: none; }
+.parte:hover { background: var(--verm); color: #000; }
+.septium { display: inline-flex; align-items: center; gap: 9px; margin-top: 12px; text-decoration: none; }
+.septium:hover { text-decoration: underline; }
+#soma { color: var(--fraco); font-size: 13px; overflow-wrap: anywhere; }
 .baixar { padding: 11px 20px; background: var(--verm); color: #000; font-weight: 700; text-decoration: none; }
 .baixar:hover { background: #fff; }
 

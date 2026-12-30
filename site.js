@@ -1,5 +1,6 @@
 // Quando a ISO estiver no ar, cole o link entre as aspas. Vazio = o botão avisa "em breve".
-const LINK_DA_ISO = '';
+const LINK_DA_ISO = 'https://sourceforge.net/projects/nixtulip/files/20261230/nixtulip-20261230-1720.iso/download';
+const TAMANHO = 2.4, SHA256 = '429d4e48917265f340025777f399238b07138b6171ce142d8397f52a86a2f1c2';
 
 const $ = q => document.querySelector(q), todos = q => document.querySelectorAll(q);
 let lingua = -1;
@@ -42,7 +43,8 @@ function usa(i) {
   todos('[data-t]').forEach(e => { e.innerHTML = t(e.dataset.t); });
   $('#idioma').textContent = IDIOMAS[i][1]; $('#idioma').setAttribute('aria-label', t('idioma') + ': ' + IDIOMAS[i][1]);
   todos('[data-alt]').forEach(e => { e.alt = t(e.dataset.alt); });
-  todos('.acao span').forEach(e => { e.textContent = LINK_DA_ISO ? '' : t('embreve'); });
+  todos('.acao span').forEach(e => { e.textContent = LINK_DA_ISO ? `ISO, ${TAMANHO.toLocaleString(IDIOMAS[i][0])} GB` : t('embreve'); });
+  $('#soma').textContent = LINK_DA_ISO ? 'SHA256 ' + SHA256 : '';
   atalhos(); novidades();
 }
 function pergunta() {
