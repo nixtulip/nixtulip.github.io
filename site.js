@@ -1,6 +1,6 @@
 // Quando a ISO estiver no ar, cole o link entre as aspas. Vazio = o botão avisa "em breve".
-const LINK_DA_ISO = 'https://sourceforge.net/projects/nixtulip/files/20261230/nixtulip-20261230-1720.iso/download';
-const TAMANHO = 2.4, SHA256 = '429d4e48917265f340025777f399238b07138b6171ce142d8397f52a86a2f1c2';
+const LINK_DA_ISO = 'https://downloads.sourceforge.net/project/nixtulip/20261230/nixtulip-20261230-2321.iso';
+const TAMANHO = 2.4, SHA256 = '6bf01fd4f386991ed6cecd7174bd573698941c5ed90db2dfeb1711b366d5d9f2';
 
 const $ = q => document.querySelector(q), todos = q => document.querySelectorAll(q);
 let lingua = -1;
