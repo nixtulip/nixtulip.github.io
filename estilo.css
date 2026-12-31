@@ -4,6 +4,8 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 52px; background: var(--fundo); }
 body { margin: 0; color: var(--texto); font: 400 16px/1.65 "0xProto", ui-monospace, monospace; }
+/* a 0xProto não tem cirílico */
+html:lang(ru) body { font-family: "DejaVu Sans Mono", Consolas, Menlo, ui-monospace, monospace; }
 a { color: inherit; text-decoration-color: var(--verm); text-underline-offset: 4px; }
 :focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
 code { color: #fff; }

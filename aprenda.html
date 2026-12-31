@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aprenda e Entenda: Nixtulip Linux</title>
-<meta name="description" content="Como o Nixtulip cuida dos programas, como usar a interface, fazer backup e instalar, sem termo técnico.">
+<meta name="description" content="Como o Nixtulip cuida dos programas, como usar a interface, o que vem no sistema e como instalar.">
 <meta property="og:title" content="Aprenda e Entenda o Nixtulip">
-<meta property="og:description" content="Programas, interface, backup e instalação, sem termo técnico.">
+<meta property="og:description" content="Programas, interface, especificações técnicas e instalação.">
 <meta property="og:image" content="https://nixtulip.github.io/prints/mesa.webp">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="favicon.png">
@@ -25,7 +25,7 @@
     <a class="marca" href="./"><img src="favicon.png" alt="Nixtulip" width="22" height="22"></a>
     <a href="#programas"><b>1</b><span data-t="m_prog"></span></a>
     <a href="#interface"><b>2</b><span data-t="m_inter"></span></a>
-    <a href="#backup"><b>3</b><span data-t="m_backup"></span></a>
+    <a href="#ficha"><b>3</b><span data-t="m_ficha"></span></a>
     <a href="#instalador"><b>4</b><span data-t="n_instalar"></span></a>
   </nav>
   <button id="idioma" type="button"></button>
@@ -83,34 +83,45 @@
     <p data-t="ix1"></p>
   </section>
 
-  <section id="backup">
-    <h2 data-t="b_t"></h2>
-    <p data-t="b_1"></p>
-    <h3 data-t="ba_t"></h3>
-    <p data-t="ba1"></p>
-    <h3 data-t="bp_t"></h3>
-    <ol>
-      <li data-t="bp1"></li>
-      <li><p data-t="bp2"></p><pre>nixtulip -l &gt; nomes.txt
-readlink ~/Apps/.nix/nix/var/nix/profiles/{,apps/}*-link &gt; lista.txt
-nix copy --to "file://${PWD// /%20}/programas?compression=zstd" $(cat lista.txt)</pre></li>
-      <li data-t="bp3"></li>
-      <li data-t="bp4"></li>
-    </ol>
-    <h3 data-t="bf_t"></h3>
+  <section id="ficha">
+    <h2 data-t="es_t"></h2>
+    <p data-t="es_1"></p>
+    <h3 data-t="es_sis"></h3>
     <dl class="lista">
-      <dt>programas</dt><dd data-t="bf1"></dd>
-      <dt>lista.txt</dt><dd data-t="bf2"></dd>
-      <dt>nomes.txt</dt><dd data-t="bf3"></dd>
+      <dt data-t="es_k"></dt><dd>Linux 7.4.0</dd>
+      <dt data-t="es_b"></dt><dd>BLFS, x86_64, glibc 2.44</dd>
+      <dt data-t="es_ini"></dt><dd>SysVinit 3.13, elogind 255.5, eudev</dd>
+      <dt data-t="es_sh"></dt><dd>mksh R59, bash 5.2.37</dd>
+      <dt data-t="es_pk"></dt><dd>Nix 2.35.6, nixpkgs 26.11</dd>
+      <dt data-t="es_net"></dt><dd>NetworkManager 1.58.1</dd>
+      <dt data-t="es_som"></dt><dd>PulseAudio 17.0</dd>
+      <dt data-t="es_fw"></dt><dd>nftables 1.1.7</dd>
+      <dt data-t="es_mem"></dt><dd>zram, earlyoom 1.9.0</dd>
+      <dt data-t="es_d"></dt><dd>ext4, LUKS</dd>
     </dl>
-    <h3 data-t="br_t"></h3>
-    <ol>
-      <li data-t="br1"></li>
-      <li><p data-t="br2"></p><pre>nix copy --no-check-sigs --from "file://${PWD// /%20}/programas" $(cat lista.txt)</pre></li>
-      <li><p data-t="br3"></p><pre>nixtulip -i gimp vlc</pre></li>
-    </ol>
-    <p data-t="br4"></p>
-    <p class="fraco" data-t="br5"></p>
+    <h3 data-t="es_int"></h3>
+    <dl class="lista">
+      <dt data-t="es_wm"></dt><dd>i3 4.25.1, Xfce 4.20</dd>
+      <dt data-t="es_x"></dt><dd>Xorg 21.1.25</dd>
+      <dt data-t="es_bar"></dt><dd>Quickshell 0.3.2</dd>
+      <dt data-t="es_term"></dt><dd>Rio 0.5.28</dd>
+      <dt data-t="es_not"></dt><dd>dunst 1.13.2</dd>
+      <dt data-t="es_ef"></dt><dd>picom 13</dd>
+      <dt data-t="es_log"></dt><dd>LXDM 0.5.3</dd>
+      <dt data-t="es_font"></dt><dd>0xProto</dd>
+    </dl>
+    <h3 data-t="es_prog"></h3>
+    <dl class="lista">
+      <dt data-t="es_nav"></dt><dd>Firefox 162.0.2</dd>
+      <dt data-t="es_med"></dt><dd>VLC 3.0.21, FFmpeg 7.1.6</dd>
+      <dt data-t="es_arq"></dt><dd>Thunar 4.20.2, Canivt</dd>
+      <dt data-t="es_txt"></dt><dd>Mousepad</dd>
+      <dt data-t="es_img"></dt><dd>Ristretto</dd>
+      <dt data-t="es_zip"></dt><dd>Xarchiver, 7-Zip 26.04</dd>
+      <dt data-t="es_part"></dt><dd>GParted 1.7.0</dd>
+      <dt data-t="es_cd"></dt><dd>Xfburn</dd>
+    </dl>
+    <p class="fraco" data-t="es_2"></p>
   </section>
 
   <section id="instalador">
